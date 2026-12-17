@@ -14,7 +14,7 @@ in {
       defaultWorkspace = "1";
     };
     extraConfig = ''
-      output eDP-1 mode 1024x768@60.004Hz
+      output DVI-I-1 modeline 108.00 1600 1624 1704 1800 900 901 904 1000 -hsync +vsync
     '';
   };
 }
